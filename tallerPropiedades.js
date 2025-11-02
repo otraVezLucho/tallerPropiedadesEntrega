@@ -23,7 +23,7 @@ function Book(title, autor){
     }
  }
 }
- 
+
 const book1 = new Book("War art","tsun tsu")
 console.log(book1.autor);
 console.log(book1.title);
@@ -152,7 +152,7 @@ player1.pause()
 player1.stop()
 */
 
-/*
+/**
 Ejercicio 4: Carrito de Compras con Descuentos (manejo de estados en un objeto
 usando métodos y condicionales (if/else).
 Tareas:
